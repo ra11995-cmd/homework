@@ -1,0 +1,13 @@
+.content {
+  padding: 40px;
+}
+
+.content__title {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.content__text {
+  font-size: 18px;
+  line-height: 1.5;
+}
